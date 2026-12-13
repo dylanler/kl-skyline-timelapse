@@ -1,0 +1,18 @@
+{
+  "name":"rise-of-kuala-lumpur",
+  "private": true,
+  "version":"1.0.0",
+  "type":"module",
+  "scripts": { "dev":"vite","build":"tsc --noEmit && vite build","preview":"vite preview" },
+  "dependencies": {
+    "@fontsource/barlow-condensed":"^5.2.0",
+    "@fontsource-variable/inter":"^5.2.0",
+    "three":"^0.180.0",
+    "lucide":"^0.536.0"
+  },
+  "devDependencies": {
+    "@types/three":"^0.180.0",
+    "typescript":"~5.9.2",
+    "vite":"^7.1.5"
+  }
+}
